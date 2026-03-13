@@ -1,0 +1,5 @@
+{
+  "name": "Cards Against Humanity Clone",
+  "description": "A pixel-perfect recreation of the Cards Against Humanity website with a headless CMS architecture and brutalist UI.",
+  "requestFramePermissions": []
+}
